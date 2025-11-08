@@ -1,0 +1,46 @@
+{
+  "name": "ally-calendar-server",
+  "version": "1.0.0",
+  "description": "Server-side Google Calendar integration for Ally Tech Services",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node production-with-db.js",
+    "dev": "nodemon server.js",
+    "start-all": "node start-all.js",
+    "production": "node production-with-db.js",
+    "calendar": "npm run dev",
+    "live-chat": "node liveChatServer.js",
+    "test-otp": "node testOTPSystem.js",
+    "test-telegram": "node testTelegram.js",
+    "test-database": "node test-database.js",
+    "check-auth": "node check-auth-config.js",
+    "check-service-account": "node check-service-account.js",
+    "migrate-to-service-account": "node migrate-to-service-account.js",
+    "setup-planetscale": "node setup-planetscale.js",
+    "setup-supabase": "node setup-supabase.js",
+    "test-database-postgresql": "node test-database-postgresql.js",
+    "setup-employees": "node setup-employees.js",
+    "test-whatsapp": "node test-whatsapp.js",
+    "test-whatsapp-business": "node test-whatsapp-business.js",
+    "test-dual-notifications": "node test-dual-notifications.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.4.0",
+    "google-auth-library": "^9.0.0",
+    "googleapis": "^128.0.0",
+    "helmet": "^7.1.0",
+    "mysql2": "^3.6.5",
+    "pg": "^8.11.3",
+    "socket.io": "^4.7.4",
+    "twilio": "^5.8.2",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
